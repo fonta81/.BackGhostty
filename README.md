@@ -12,7 +12,7 @@ My personal [Ghostty](https://ghostty.org) configuration.
 Copy the config to your Ghostty folder:
 
 ```sh
-git clone <repo-url> ~/.config/ghostty
+git clone https://github.com/fonta81/.BackGhostty.git ~/.config/ghostty
 ```
 
 Or, if the folder already exists, copy just what you need:
