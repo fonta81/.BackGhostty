@@ -1,7 +1,7 @@
 # Yo
 theme = dankcolors
 font-family = "JetBrainsMono Nerd Font"
-font-size = 11
+font-size = 13
 command = /usr/bin/zsh
 
 # Window Configuration
